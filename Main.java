@@ -5,5 +5,8 @@ public class Main {
         System.out.println("Version 1.0.0 lista para producción y arreglo el bug");
         Despedida despedida = new Despedida();
         System.out.println(despedida.generarDespedida("Mundo"));
+        System.out.println("***************");
+        System.out.println("* JAVA PROJECT *");
+        System.out.println("***************");
     }
 }
